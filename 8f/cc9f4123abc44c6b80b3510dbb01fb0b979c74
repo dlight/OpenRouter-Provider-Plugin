@@ -1,0 +1,76 @@
+README.md
+  s_79fbd57986941c::t_a8aefa128d0fac 10
+  s_79fbd57986941c::t_784b81ca80d243 9,77,79
+  s_79fbd57986941c::t_bc40085733a677 83
+tests/openrouter.test.ts
+  s_79fbd57986941c::t_4f686a3a69dbae 3-13,15,70,74-81,94-111,113-130,132-193
+  s_79fbd57986941c::t_472960c5043cf0 131
+  s_79fbd57986941c::t_659b8eb0a9b720 112
+gui/init.ts
+  s_79fbd57986941c::t_8b34f35a876c99 123,162
+  s_79fbd57986941c::t_9c1a5374142870 267-268
+  s_79fbd57986941c::t_cbf5cc3fd82c86 264,271
+  s_79fbd57986941c::t_5b8a09b3c6856c 215-222,230,270
+  s_79fbd57986941c::t_0e0eac79e79f08 371
+  s_79fbd57986941c::t_8eec7598a1b4d6 6
+  s_79fbd57986941c::t_784b81ca80d243 3,265-266,269
+tests/server-rpc.test.ts
+  s_79fbd57986941c::t_26bb015973d33b 15-18
+  s_79fbd57986941c::t_ddb0b0ea717c61 69,71,88,95
+tests/providers.test.ts
+  s_79fbd57986941c::t_dbb9b34772a907 50,102
+  s_79fbd57986941c::t_784b81ca80d243 57,98
+  s_79fbd57986941c::t_4fa55547f0205a 34-44
+  s_79fbd57986941c::t_753f068fe5fcb3 75-87
+dist/tui.js
+  s_79fbd57986941c::t_46269a4fbdbac6 50-53,148-260,273-294,323,537,558-559,561-562,605,730,751-754,757,771-773,786-788
+  s_79fbd57986941c::t_784b81ca80d243 303,713,755-756,758-759,774,789
+  s_79fbd57986941c::t_0391577b231fa3 344,761
+src/openrouter.ts
+  s_79fbd57986941c::t_833819d25ac91d 1,67-238,244-245,260-282
+gui/shared/providers.ts
+  s_79fbd57986941c::t_479bd243bee132 69,73
+  s_79fbd57986941c::t_8eaef821897d67 8,47
+  s_79fbd57986941c::t_6e6f4e1f1122e8 81
+  s_79fbd57986941c::t_784b81ca80d243 21,72
+  s_79fbd57986941c::t_8324f5062a29ed 13
+src/server.ts
+  s_79fbd57986941c::t_45af1fbc10e4a7 16,18,26
+gui/shared/format.ts
+  s_79fbd57986941c::t_5d919f0fecf764 44-53
+src/tui.tsx
+  s_79fbd57986941c::t_09f5f86609d141 183
+  s_79fbd57986941c::t_3ef53248c2363b 237,241
+  s_79fbd57986941c::t_31458e6a9d628b 215
+  s_79fbd57986941c::t_784b81ca80d243 6,238-240
+  s_79fbd57986941c::t_1612a3d7aaf225 125
+  s_79fbd57986941c::t_518eadfacc7f74 148-150
+  s_79fbd57986941c::t_09b443c87db0ae 10
+tests/verify-sidebar.mjs
+  s_79fbd57986941c::t_4d4a59ab3e3bde 20-45,156-157
+gui/shared/types.ts
+  s_79fbd57986941c::t_1da9a682b61420 39-42
+src/rpc.ts
+  s_79fbd57986941c::t_8f5159e4cc264a 18-19,41-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8fcc9f4123abc44c6b80b3510dbb01fb0b979c74",
+  "prompts": {},
+  "humans": {
+    "h_5ced8ff69acc12": {
+      "author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "deepseek/deepseek-v4.1-flash-1214"
+      },
+      "human_author": null
+    }
+  }
+}
