@@ -1,0 +1,21 @@
+tests/verify-sidebar.mjs
+  s_79fbd57986941c::t_9dcda96bef5d2e 94-105
+  s_79fbd57986941c::t_dbe58a10bb21af 69
+  s_79fbd57986941c::t_e0ad2fbb29706f 33,172-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2cc9257089212bce2e037c338157c69a2739d25f",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
