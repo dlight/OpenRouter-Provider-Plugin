@@ -1,0 +1,98 @@
+issues/1-desktop-rust-gui-migration/scripts/gui-test/stage-v1.ts
+  s_79fbd57986941c::t_ff914b524c70d3 1-432
+issues/1-desktop-rust-gui-migration/research.md
+  s_79fbd57986941c::t_37ce586b497207 156-170
+  s_79fbd57986941c::t_975ca5b6002d02 121-155
+  s_79fbd57986941c::t_bce7fca9409d13 1-120
+issues/1-desktop-rust-gui-migration/scripts/gui-test/tree-home.json
+  s_79fbd57986941c::t_756ac2b9ded33b 1-327
+issues/1-desktop-rust-gui-migration.md
+  s_79fbd57986941c::t_d97d4ea6301bd2 3
+  s_79fbd57986941c::t_41dc8ff48a873d 1-2,4-48
+issues/2-desktop-gui-port.md
+  s_79fbd57986941c::t_37d63fbd112648 1-2,4-42
+  s_79fbd57986941c::t_9849d2293b8f11 3
+issues/README.md
+  s_79fbd57986941c::t_95830e9a8714da 5-7
+  s_79fbd57986941c::t_3ef64cf6aeb602 1-4
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive2.sh
+  s_79fbd57986941c::t_bb2b003c3983cd 1-28
+issues/1-desktop-rust-gui-migration/scripts/minimal-gui/plugin.toml
+  s_79fbd57986941c::t_a2fef75b9e057f 1-6
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive9.sh
+  s_79fbd57986941c::t_32b0c080c37ebf 1-26
+issues/1-desktop-rust-gui-migration/scripts/tree-session.json
+  s_79fbd57986941c::t_406168afac73c0 1-15499
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive8.sh
+  s_79fbd57986941c::t_14346ef463ba8c 1-28
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive3.sh
+  s_79fbd57986941c::t_4a149641bbfdbd 1-37
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive11.sh
+  s_79fbd57986941c::t_ca706422153e4b 1-45
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive4.sh
+  s_79fbd57986941c::t_fdc6263f5bac82 1-45
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive5.sh
+  s_79fbd57986941c::t_0f9825c23ca4e6 1-65
+issues/1-desktop-rust-gui-migration/scripts/gui-test/tree-headless-final.json
+  s_79fbd57986941c::t_197ec32540daf7 1-15272
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive10.sh
+  s_79fbd57986941c::t_87cb1df40e5220 1-39
+issues/1-desktop-rust-gui-migration/scripts/gui-test/stage-v3.ts
+  s_79fbd57986941c::t_ff914b524c70d3 1-489
+issues/1-desktop-rust-gui-migration/scripts/.gitignore
+  s_79fbd57986941c::t_b1569fc9514871 5
+  s_79fbd57986941c::t_ae9b8699ea70d4 1-4
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive7.sh
+  s_79fbd57986941c::t_29cb4450554d1a 1-47
+issues/1-desktop-rust-gui-migration/scripts/composer-toast.txt
+  s_79fbd57986941c::t_d06532a79fb149 1-561
+issues/3-desktop-composer-pill.md
+  s_79fbd57986941c::t_922757e64048a4 1-2,4-37
+  s_79fbd57986941c::t_a5fad90adf375a 3
+issues/1-desktop-rust-gui-migration/scripts/tree-draft.json
+  s_79fbd57986941c::t_2b9d7bd0f2824a 1-8916
+issues/1-desktop-rust-gui-migration/scripts/window-context.txt
+  s_79fbd57986941c::t_d06532a79fb149 1-651
+issues/1-desktop-rust-gui-migration/scripts/minimal-gui/init.ts
+  s_79fbd57986941c::t_a2fef75b9e057f 1-2,5,15
+  s_79fbd57986941c::t_2e7c481ee906b2 6-7,9-10,12-14
+  s_79fbd57986941c::t_71a78228a4a329 3-4,8,11
+issues/1-desktop-rust-gui-migration/scripts/tree-session-gated.json
+  s_79fbd57986941c::t_2e7c481ee906b2 1-15511
+README.md
+  s_79fbd57986941c::t_af693e00208a94 65
+  s_79fbd57986941c::t_d26f96f3b000c2 107-109
+  s_79fbd57986941c::t_d74e9f16ec70a3 14,70
+  s_79fbd57986941c::t_4e9559557af2a8 9
+  s_79fbd57986941c::t_a4d084f440d3a6 19
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive6.sh
+  s_79fbd57986941c::t_fe9da4c63d9901 1-67
+issues/1-desktop-rust-gui-migration/scripts/gui-test/make-stages.py
+  s_79fbd57986941c::t_bdebc7d3aecbf2 1-81
+issues/2-desktop-gui-port/writing-a-plugin.md
+  s_79fbd57986941c::t_a0a85bcbd5a8db 1-412
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive.sh
+  s_79fbd57986941c::t_c23352c98b5d55 1-31
+issues/1-desktop-rust-gui-migration/scripts/gui-test/stage-v2.ts
+  s_79fbd57986941c::t_ff914b524c70d3 1-471
+issues/1-desktop-rust-gui-migration/scripts/services.txt
+  s_79fbd57986941c::t_d06532a79fb149 1-341
+issues/1-desktop-rust-gui-migration/scripts/gui-test/drive12.sh
+  s_79fbd57986941c::t_9eeffbac3866e6 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e38b32033da4a2c43a4339f74cd145502aaf5cc",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
