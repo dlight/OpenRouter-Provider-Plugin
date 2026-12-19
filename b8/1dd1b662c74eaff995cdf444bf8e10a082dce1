@@ -1,0 +1,58 @@
+gui/shared/types.ts
+  s_79fbd57986941c::t_1da9a682b61420 39-42
+gui/shared/format.ts
+  s_79fbd57986941c::t_5d919f0fecf764 44-53
+gui/init.ts
+  s_79fbd57986941c::t_b83a6f58c32e7f 3
+  s_79fbd57986941c::t_9ae7b4b52f7638 260-263
+  s_79fbd57986941c::t_8b34f35a876c99 123,162
+  s_79fbd57986941c::t_0e0eac79e79f08 363
+src/rpc.ts
+  s_79fbd57986941c::t_8f5159e4cc264a 18-19,41-42
+src/tui.tsx
+  s_79fbd57986941c::t_09f5f86609d141 183,237-239
+  s_79fbd57986941c::t_1612a3d7aaf225 6,125
+  s_79fbd57986941c::t_518eadfacc7f74 148-150
+  s_79fbd57986941c::t_646e093b1dd5bd 240-241
+tests/providers.test.ts
+  s_79fbd57986941c::t_dbb9b34772a907 50,85,89
+  s_79fbd57986941c::t_4fa55547f0205a 34-44,57
+tests/openrouter.test.ts
+  s_79fbd57986941c::t_4f686a3a69dbae 3-13,15,70,74-81,94-111,113-130,132-193
+  s_79fbd57986941c::t_659b8eb0a9b720 112
+  s_79fbd57986941c::t_472960c5043cf0 131
+src/server.ts
+  s_79fbd57986941c::t_45af1fbc10e4a7 16,18,26
+dist/tui.js
+  s_79fbd57986941c::t_46269a4fbdbac6 50-53,148-260,273-294,303,323,537,558-559,561-562,605,713,730,751-759,761,771-774,786-789
+gui/shared/providers.ts
+  s_79fbd57986941c::t_76268e5d2c4936 20
+  s_79fbd57986941c::t_8eaef821897d67 8,46
+tests/server-rpc.test.ts
+  s_79fbd57986941c::t_26bb015973d33b 15-18
+  s_79fbd57986941c::t_ddb0b0ea717c61 69,71,88,95
+README.md
+  s_79fbd57986941c::t_09bc51cf5caa39 79
+  s_79fbd57986941c::t_a8aefa128d0fac 9-10,77
+  s_79fbd57986941c::t_bc40085733a677 83
+src/openrouter.ts
+  s_79fbd57986941c::t_833819d25ac91d 1,67-238,244-245,260-282
+tests/verify-sidebar.mjs
+  s_79fbd57986941c::t_4d4a59ab3e3bde 20-45,156-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b81dd1b662c74eaff995cdf444bf8e10a082dce1",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "deepseek/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
