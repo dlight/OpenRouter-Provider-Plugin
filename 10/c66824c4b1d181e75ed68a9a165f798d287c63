@@ -1,0 +1,14 @@
+.gitignore
+  h_5ced8ff69acc12 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "10c66824c4b1d181e75ed68a9a165f798d287c63",
+  "prompts": {},
+  "humans": {
+    "h_5ced8ff69acc12": {
+      "author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
