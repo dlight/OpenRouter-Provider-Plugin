@@ -1,0 +1,45 @@
+README.md
+  s_79fbd57986941c::t_4c25d5216fecc8 9
+  s_79fbd57986941c::t_9f1e100c294dda 77
+dist/tui.js
+  s_79fbd57986941c::t_490f3f98fe64fd 54-60,307,311,332,740,768-774,789-791,806-808
+tests/format.test.ts
+  s_79fbd57986941c::t_33803d2bfb65c9 3-13
+  s_79fbd57986941c::t_746529dddfd9bf 33-41
+gui/shared/providers.ts
+  s_79fbd57986941c::t_7385f6a8b740f5 43-45,51
+  s_79fbd57986941c::t_9549e5bf08329c 23
+  s_79fbd57986941c::t_37ef3e68cb9c9d 9
+  s_79fbd57986941c::t_cca0efc9da250f 19
+tests/providers.test.ts
+  s_79fbd57986941c::t_53b53554a1f1a3 47-58
+  s_79fbd57986941c::t_4dc81ac1a990e1 82
+  s_79fbd57986941c::t_96aeb39e79a14d 123,128
+src/tui.tsx
+  s_79fbd57986941c::t_3ef53248c2363b 242-243,245
+  s_79fbd57986941c::t_7bab40cc8f965a 6
+gui/shared/format.ts
+  s_79fbd57986941c::t_289e8e01a88ba7 54-62
+tests/verify-sidebar.mjs
+  s_79fbd57986941c::t_490f3f98fe64fd 139,170,176
+  s_79fbd57986941c::t_4f23030b1c5a39 158-159
+gui/init.ts
+  s_79fbd57986941c::t_4d8f43a5ea3e59 3
+  s_79fbd57986941c::t_cbf5cc3fd82c86 272-273,279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf52576aae4383b77d7d9540d8a6041a2ef8cd76",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "deepseek/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
