@@ -1,0 +1,22 @@
+src/tui.tsx
+  s_79fbd57986941c::t_db7b0725bc820b 178,232
+  s_79fbd57986941c::t_219ca452b13fe4 164
+dist/tui.js
+  s_79fbd57986941c::t_6835772cce22e6 434-514,516,519-522,524-650
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "673c9ef48e2baeddf81d5f717cfd8fe0a92563a4",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
