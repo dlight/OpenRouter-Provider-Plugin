@@ -1,0 +1,19 @@
+gui/init.ts
+  s_79fbd57986941c::t_496e10462e1174 384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "23492f92f8f4c5701fdcee73add1374c1b3b5c0f",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "deepseek/deepseek-v4.1-flash-1214"
+      },
+      "human_author": null
+    }
+  }
+}
