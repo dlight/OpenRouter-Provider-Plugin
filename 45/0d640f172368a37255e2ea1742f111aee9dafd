@@ -1,0 +1,20 @@
+gui/init.ts
+  s_79fbd57986941c::t_74ee46bd1c28e9 448
+  s_79fbd57986941c::t_1a33bbc46c957e 333-346,382-387,439-447,449-450,464-470
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "450d640f172368a37255e2ea1742f111aee9dafd",
+  "prompts": {},
+  "sessions": {
+    "s_79fbd57986941c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d73092f3cffeJ16dR3bza8zEU6",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
