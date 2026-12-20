@@ -1,0 +1,19 @@
+README.md
+  s_fa8cc1fcf863e3::t_922c0ad701f29a 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d58d48200fdddf105ddd31836bb163da533b200d",
+  "prompts": {},
+  "sessions": {
+    "s_fa8cc1fcf863e3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6cbc8b1dffeaSt4ggb8oMI0A2",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Elias Gabriel Amaral da Silva <tolkiendili@gmail.com>"
+    }
+  }
+}
