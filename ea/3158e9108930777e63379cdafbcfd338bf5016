@@ -1,0 +1,20 @@
+README.md
+  s_fa8cc1fcf863e3::t_d8dfcd4d1e199a 4
+  s_fa8cc1fcf863e3::t_67a3c3b688f545 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea3158e9108930777e63379cdafbcfd338bf5016",
+  "prompts": {},
+  "sessions": {
+    "s_fa8cc1fcf863e3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6cbc8b1dffeaSt4ggb8oMI0A2",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": null
+    }
+  }
+}
